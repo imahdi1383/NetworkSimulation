@@ -1,10 +1,9 @@
 # شبیه‌سازی پروتکل ARP در شبکه
 
 این پروژه یک شبیه‌ساز ساده شبکه است که نحوه عملکرد پروتکل ARP (Address Resolution Protocol) را در یک توپولوژی خطی نشان می‌دهد.
+در فایل [Problem.pdf](docs/Problem.pdf) موجود در پوشه `docs` جزئیات مسئله بیان شده است.
 
-
-![alt text](screenshot.jpg)
-
+![alt text](docs/screenshot.jpg)
 
 ## پیش‌نیازها
 
@@ -20,8 +19,6 @@ java -version
 در شرایط اینترنت ملی یا در صورت عدم دسترسی به سایت اصلی، میتوانید `Java SE Development Kit` را از [soft98.ir](https://soft98.ir/software/692-sun-java-se-runtime-environment.html) دانلود کنید
 
 ## نحوه اجرا
-
-### 1. دانلود پروژه
 
 پس از دانلود پروژه، وارد پوشه src شوید و در ترمینال کد های زیر را اجرا کنید:
 ```bash
@@ -56,7 +53,6 @@ Router3 wants to send packet to Destination
 === Communication Established ===
 Total ARP executions: 4
 ```
-
 ## ساختار کد
 
 ### فایل `NetworkNode.java`
@@ -76,7 +72,7 @@ Total ARP executions: 4
 - **شمارش تعداد اجرای ARP**
 
 ## توپولوژی شبکه
-![alt text](topology.png)
+![alt text](docs/topology.png)
 ```text
 Source → R1 → R2 → R3 → Destination
 ```
