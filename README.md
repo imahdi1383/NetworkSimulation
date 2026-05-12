@@ -76,7 +76,7 @@ Total ARP executions: 4
 - **شمارش تعداد اجرای ARP**
 
 ## توپولوژی شبکه
-
+![alt text](topology.png)
 ```text
 Source → R1 → R2 → R3 → Destination
 ```
