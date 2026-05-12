@@ -2,6 +2,10 @@
 
 این پروژه یک شبیه‌ساز ساده شبکه است که نحوه عملکرد پروتکل ARP (Address Resolution Protocol) را در یک توپولوژی خطی نشان می‌دهد.
 
+
+![alt text](screenshot.jpg)
+
+
 ## پیش‌نیازها
 
 - **Java Development Kit (JDK)** نسخه 8 یا بالاتر
